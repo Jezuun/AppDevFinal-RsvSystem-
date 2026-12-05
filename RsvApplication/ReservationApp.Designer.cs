@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this._name = new System.Windows.Forms.TextBox();
             this._phone = new System.Windows.Forms.TextBox();
             this._notes = new System.Windows.Forms.TextBox();
@@ -72,6 +72,8 @@
             this.TableColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.StatusColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.NotesColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.LangLabel = new System.Windows.Forms.Label();
+            this.LanguageComboBox = new System.Windows.Forms.ComboBox();
             ((System.ComponentModel.ISupportInitialize)(this._party)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this._grid)).BeginInit();
             this.SuspendLayout();
@@ -80,7 +82,7 @@
             // 
             this._name.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._name.Location = new System.Drawing.Point(32, 146);
-            this._name.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._name.Margin = new System.Windows.Forms.Padding(4);
             this._name.Name = "_name";
             this._name.Size = new System.Drawing.Size(359, 29);
             this._name.TabIndex = 0;
@@ -89,7 +91,7 @@
             // 
             this._phone.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._phone.Location = new System.Drawing.Point(429, 146);
-            this._phone.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._phone.Margin = new System.Windows.Forms.Padding(4);
             this._phone.Name = "_phone";
             this._phone.Size = new System.Drawing.Size(359, 29);
             this._phone.TabIndex = 1;
@@ -98,7 +100,7 @@
             // 
             this._notes.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._notes.Location = new System.Drawing.Point(1224, 233);
-            this._notes.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._notes.Margin = new System.Windows.Forms.Padding(4);
             this._notes.Name = "_notes";
             this._notes.Size = new System.Drawing.Size(359, 29);
             this._notes.TabIndex = 3;
@@ -127,97 +129,105 @@
             // 
             // guestlbl
             // 
+            this.guestlbl.AutoSize = true;
             this.guestlbl.BackColor = System.Drawing.SystemColors.Control;
             this.guestlbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guestlbl.ForeColor = System.Drawing.Color.Gray;
             this.guestlbl.Location = new System.Drawing.Point(32, 118);
             this.guestlbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.guestlbl.Name = "guestlbl";
-            this.guestlbl.Size = new System.Drawing.Size(105, 21);
+            this.guestlbl.Size = new System.Drawing.Size(97, 20);
             this.guestlbl.TabIndex = 6;
             this.guestlbl.Text = "Guest Name :";
             // 
             // phoneLbl
             // 
+            this.phoneLbl.AutoSize = true;
             this.phoneLbl.BackColor = System.Drawing.SystemColors.Control;
             this.phoneLbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.phoneLbl.ForeColor = System.Drawing.Color.Gray;
             this.phoneLbl.Location = new System.Drawing.Point(429, 118);
             this.phoneLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.phoneLbl.Name = "phoneLbl";
-            this.phoneLbl.Size = new System.Drawing.Size(136, 21);
+            this.phoneLbl.Size = new System.Drawing.Size(119, 20);
             this.phoneLbl.TabIndex = 7;
             this.phoneLbl.Text = "Phone Number  :";
             // 
             // rsvDateLbl
             // 
+            this.rsvDateLbl.AutoSize = true;
             this.rsvDateLbl.BackColor = System.Drawing.SystemColors.Control;
             this.rsvDateLbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rsvDateLbl.ForeColor = System.Drawing.Color.Gray;
             this.rsvDateLbl.Location = new System.Drawing.Point(827, 118);
             this.rsvDateLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.rsvDateLbl.Name = "rsvDateLbl";
-            this.rsvDateLbl.Size = new System.Drawing.Size(136, 21);
+            this.rsvDateLbl.Size = new System.Drawing.Size(133, 20);
             this.rsvDateLbl.TabIndex = 8;
             this.rsvDateLbl.Text = "Reservation Date  :";
             // 
             // Timelbl
             // 
+            this.Timelbl.AutoSize = true;
             this.Timelbl.BackColor = System.Drawing.SystemColors.Control;
             this.Timelbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Timelbl.ForeColor = System.Drawing.Color.Gray;
             this.Timelbl.Location = new System.Drawing.Point(1224, 118);
             this.Timelbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Timelbl.Name = "Timelbl";
-            this.Timelbl.Size = new System.Drawing.Size(57, 21);
+            this.Timelbl.Size = new System.Drawing.Size(53, 20);
             this.Timelbl.TabIndex = 9;
             this.Timelbl.Text = "Time  :";
             // 
             // partySizeLbl
             // 
+            this.partySizeLbl.AutoSize = true;
             this.partySizeLbl.BackColor = System.Drawing.SystemColors.Control;
             this.partySizeLbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.partySizeLbl.ForeColor = System.Drawing.Color.Gray;
             this.partySizeLbl.Location = new System.Drawing.Point(32, 204);
             this.partySizeLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.partySizeLbl.Name = "partySizeLbl";
-            this.partySizeLbl.Size = new System.Drawing.Size(105, 25);
+            this.partySizeLbl.Size = new System.Drawing.Size(83, 20);
             this.partySizeLbl.TabIndex = 10;
             this.partySizeLbl.Text = "Party Size  :";
             // 
             // tblLbl
             // 
+            this.tblLbl.AutoSize = true;
             this.tblLbl.BackColor = System.Drawing.SystemColors.Control;
             this.tblLbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tblLbl.ForeColor = System.Drawing.Color.Gray;
             this.tblLbl.Location = new System.Drawing.Point(429, 204);
             this.tblLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.tblLbl.Name = "tblLbl";
-            this.tblLbl.Size = new System.Drawing.Size(69, 25);
+            this.tblLbl.Size = new System.Drawing.Size(55, 20);
             this.tblLbl.TabIndex = 11;
             this.tblLbl.Text = "Table  :";
             // 
             // statusLbl
             // 
+            this.statusLbl.AutoSize = true;
             this.statusLbl.BackColor = System.Drawing.SystemColors.Control;
             this.statusLbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.statusLbl.ForeColor = System.Drawing.Color.Gray;
             this.statusLbl.Location = new System.Drawing.Point(827, 204);
             this.statusLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.statusLbl.Name = "statusLbl";
-            this.statusLbl.Size = new System.Drawing.Size(69, 25);
+            this.statusLbl.Size = new System.Drawing.Size(60, 20);
             this.statusLbl.TabIndex = 12;
             this.statusLbl.Text = "Status  :";
             // 
             // notesLbl
             // 
+            this.notesLbl.AutoSize = true;
             this.notesLbl.BackColor = System.Drawing.SystemColors.Control;
             this.notesLbl.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.notesLbl.ForeColor = System.Drawing.Color.Gray;
             this.notesLbl.Location = new System.Drawing.Point(1224, 204);
             this.notesLbl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.notesLbl.Name = "notesLbl";
-            this.notesLbl.Size = new System.Drawing.Size(141, 25);
+            this.notesLbl.Size = new System.Drawing.Size(127, 20);
             this.notesLbl.TabIndex = 13;
             this.notesLbl.Text = "Notes(Optional)  :";
             // 
@@ -227,7 +237,7 @@
             this._date.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._date.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
             this._date.Location = new System.Drawing.Point(827, 146);
-            this._date.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._date.Margin = new System.Windows.Forms.Padding(4);
             this._date.Name = "_date";
             this._date.Size = new System.Drawing.Size(359, 29);
             this._date.TabIndex = 14;
@@ -238,7 +248,7 @@
             this._time.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._time.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
             this._time.Location = new System.Drawing.Point(1224, 146);
-            this._time.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._time.Margin = new System.Windows.Forms.Padding(4);
             this._time.Name = "_time";
             this._time.ShowUpDown = true;
             this._time.Size = new System.Drawing.Size(359, 29);
@@ -248,7 +258,7 @@
             // 
             this._party.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._party.Location = new System.Drawing.Point(32, 233);
-            this._party.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._party.Margin = new System.Windows.Forms.Padding(4);
             this._party.Maximum = new decimal(new int[] {
             20,
             0,
@@ -275,7 +285,7 @@
             this._table.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._table.FormattingEnabled = true;
             this._table.Location = new System.Drawing.Point(429, 233);
-            this._table.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._table.Margin = new System.Windows.Forms.Padding(4);
             this._table.Name = "_table";
             this._table.Size = new System.Drawing.Size(359, 29);
             this._table.TabIndex = 17;
@@ -286,7 +296,7 @@
             this._status.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._status.FormattingEnabled = true;
             this._status.Location = new System.Drawing.Point(827, 233);
-            this._status.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._status.Margin = new System.Windows.Forms.Padding(4);
             this._status.Name = "_status";
             this._status.Size = new System.Drawing.Size(359, 29);
             this._status.TabIndex = 18;
@@ -297,7 +307,7 @@
             this._add.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._add.ForeColor = System.Drawing.Color.White;
             this._add.Location = new System.Drawing.Point(32, 294);
-            this._add.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._add.Margin = new System.Windows.Forms.Padding(4);
             this._add.Name = "_add";
             this._add.Size = new System.Drawing.Size(200, 44);
             this._add.TabIndex = 19;
@@ -321,7 +331,7 @@
             // 
             this._update.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._update.Location = new System.Drawing.Point(245, 294);
-            this._update.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._update.Margin = new System.Windows.Forms.Padding(4);
             this._update.Name = "_update";
             this._update.Size = new System.Drawing.Size(213, 44);
             this._update.TabIndex = 21;
@@ -333,7 +343,7 @@
             // 
             this._clear.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._clear.Location = new System.Drawing.Point(619, 294);
-            this._clear.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._clear.Margin = new System.Windows.Forms.Padding(4);
             this._clear.Name = "_clear";
             this._clear.Size = new System.Drawing.Size(160, 44);
             this._clear.TabIndex = 22;
@@ -345,7 +355,7 @@
             // 
             this._delete.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._delete.Location = new System.Drawing.Point(472, 294);
-            this._delete.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._delete.Margin = new System.Windows.Forms.Padding(4);
             this._delete.Name = "_delete";
             this._delete.Size = new System.Drawing.Size(133, 44);
             this._delete.TabIndex = 23;
@@ -368,7 +378,7 @@
             // 
             this._search.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._search.Location = new System.Drawing.Point(93, 410);
-            this._search.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._search.Margin = new System.Windows.Forms.Padding(4);
             this._search.Name = "_search";
             this._search.Size = new System.Drawing.Size(279, 27);
             this._search.TabIndex = 25;
@@ -378,7 +388,7 @@
             // 
             this._filterDate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._filterDate.Location = new System.Drawing.Point(400, 414);
-            this._filterDate.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._filterDate.Margin = new System.Windows.Forms.Padding(4);
             this._filterDate.Name = "_filterDate";
             this._filterDate.Size = new System.Drawing.Size(176, 30);
             this._filterDate.TabIndex = 26;
@@ -391,7 +401,7 @@
             this.filterDatePicker.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.filterDatePicker.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.filterDatePicker.Location = new System.Drawing.Point(587, 410);
-            this.filterDatePicker.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.filterDatePicker.Margin = new System.Windows.Forms.Padding(4);
             this.filterDatePicker.Name = "filterDatePicker";
             this.filterDatePicker.Size = new System.Drawing.Size(172, 27);
             this.filterDatePicker.TabIndex = 27;
@@ -414,7 +424,7 @@
             this._sort.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this._sort.FormattingEnabled = true;
             this._sort.Location = new System.Drawing.Point(843, 410);
-            this._sort.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._sort.Margin = new System.Windows.Forms.Padding(4);
             this._sort.Name = "_sort";
             this._sort.Size = new System.Drawing.Size(205, 28);
             this._sort.TabIndex = 29;
@@ -424,7 +434,7 @@
             // 
             this.jsonButton.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.jsonButton.Location = new System.Drawing.Point(1080, 406);
-            this.jsonButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.jsonButton.Margin = new System.Windows.Forms.Padding(4);
             this.jsonButton.Name = "jsonButton";
             this.jsonButton.Size = new System.Drawing.Size(213, 44);
             this.jsonButton.TabIndex = 30;
@@ -436,7 +446,7 @@
             // 
             this.csvButton.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.csvButton.Location = new System.Drawing.Point(1307, 406);
-            this.csvButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.csvButton.Margin = new System.Windows.Forms.Padding(4);
             this.csvButton.Name = "csvButton";
             this.csvButton.Size = new System.Drawing.Size(193, 44);
             this.csvButton.TabIndex = 31;
@@ -473,7 +483,7 @@
             this.StatusColumn,
             this.NotesColumn});
             this._grid.Location = new System.Drawing.Point(32, 507);
-            this._grid.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this._grid.Margin = new System.Windows.Forms.Padding(4);
             this._grid.Name = "_grid";
             this._grid.ReadOnly = true;
             this._grid.RowHeadersWidth = 51;
@@ -509,8 +519,8 @@
             // DateColumn
             // 
             this.DateColumn.DataPropertyName = "Start";
-            dataGridViewCellStyle1.Format = "ddd, MMM d";
-            this.DateColumn.DefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.Format = "ddd, MMM d";
+            this.DateColumn.DefaultCellStyle = dataGridViewCellStyle3;
             this.DateColumn.HeaderText = "Date";
             this.DateColumn.MinimumWidth = 6;
             this.DateColumn.Name = "DateColumn";
@@ -519,8 +529,8 @@
             // TimeColumn
             // 
             this.TimeColumn.DataPropertyName = "Start";
-            dataGridViewCellStyle2.Format = "h:mm tt";
-            this.TimeColumn.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle4.Format = "h:mm tt";
+            this.TimeColumn.DefaultCellStyle = dataGridViewCellStyle4;
             this.TimeColumn.HeaderText = "Time";
             this.TimeColumn.MinimumWidth = 6;
             this.TimeColumn.Name = "TimeColumn";
@@ -558,11 +568,38 @@
             this.NotesColumn.Name = "NotesColumn";
             this.NotesColumn.ReadOnly = true;
             // 
+            // LangLabel
+            // 
+            this.LangLabel.AutoSize = true;
+            this.LangLabel.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LangLabel.ForeColor = System.Drawing.Color.Gray;
+            this.LangLabel.Location = new System.Drawing.Point(1224, 30);
+            this.LangLabel.Name = "LangLabel";
+            this.LangLabel.Size = new System.Drawing.Size(81, 20);
+            this.LangLabel.TabIndex = 34;
+            this.LangLabel.Text = "Language :";
+            // 
+            // LanguageComboBox
+            // 
+            this.LanguageComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.LanguageComboBox.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LanguageComboBox.FormattingEnabled = true;
+            this.LanguageComboBox.Items.AddRange(new object[] {
+            "English",
+            "French",
+            "Spanish"});
+            this.LanguageComboBox.Location = new System.Drawing.Point(1330, 26);
+            this.LanguageComboBox.Name = "LanguageComboBox";
+            this.LanguageComboBox.Size = new System.Drawing.Size(253, 28);
+            this.LanguageComboBox.TabIndex = 35;
+            // 
             // ReservationApp
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1632, 961);
+            this.Controls.Add(this.LanguageComboBox);
+            this.Controls.Add(this.LangLabel);
             this.Controls.Add(this._grid);
             this.Controls.Add(this._summary);
             this.Controls.Add(this.csvButton);
@@ -596,7 +633,7 @@
             this.Controls.Add(this._notes);
             this.Controls.Add(this._phone);
             this.Controls.Add(this._name);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "ReservationApp";
             this.Text = "Reservation Application";
             ((System.ComponentModel.ISupportInitialize)(this._party)).EndInit();
@@ -650,6 +687,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn TableColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn StatusColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn NotesColumn;
+        private System.Windows.Forms.Label LangLabel;
+        private System.Windows.Forms.ComboBox LanguageComboBox;
     }
 }
 

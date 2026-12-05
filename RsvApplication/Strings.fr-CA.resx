@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="table_item" xml:space="preserve">
+    <value>Table {0} - {1} places</value>
+  </data>
+  <data name="sort_0" xml:space="preserve">
+    <value>Date et heure</value>
+  </data>
+  <data name="sort_1" xml:space="preserve">
+    <value>Nom du client</value>
+  </data>
+  <data name="sort_2" xml:space="preserve">
+    <value>Numéro de table</value>
+  </data>
+  <data name="status_Confirmed" xml:space="preserve">
+    <value>Confirmée</value>
+  </data>
+  <data name="status_Seated" xml:space="preserve">
+    <value>Installée</value>
+  </data>
+  <data name="status_Completed" xml:space="preserve">
+    <value>Terminée</value>
+  </data>
+  <data name="status_Cancelled" xml:space="preserve">
+    <value>Annulée</value>
+  </data>
+  <data name="status_NoShow" xml:space="preserve">
+    <value>Non présenté</value>
+  </data>
+  <data name="summary" xml:space="preserve">
+    <value>{0}   {1} réservations   {2} personnes</value>
+  </data>
+  <data name="msg_name_phone" xml:space="preserve">
+    <value>Entrez le nom et le numéro de téléphone du client.</value>
+  </data>
+  <data name="msg_table_status" xml:space="preserve">
+    <value>Choisissez une table et un statut.</value>
+  </data>
+  <data name="msg_future" xml:space="preserve">
+    <value>Choisissez une date et une heure futures.</value>
+  </data>
+  <data name="msg_hours" xml:space="preserve">
+    <value>Choisissez une heure de début entre 11 h et 20 h 30.</value>
+  </data>
+  <data name="msg_seats" xml:space="preserve">
+    <value>Cette table n'a pas assez de places.</value>
+  </data>
+  <data name="msg_conflict" xml:space="preserve">
+    <value>Cette table est déjà réservée à ce moment.</value>
+  </data>
+  <data name="msg_added" xml:space="preserve">
+    <value>Réservation ajoutée.</value>
+  </data>
+  <data name="msg_select_first" xml:space="preserve">
+    <value>Sélectionnez d'abord une réservation dans la liste.</value>
+  </data>
+  <data name="msg_not_found" xml:space="preserve">
+    <value>Réservation introuvable.</value>
+  </data>
+  <data name="msg_updated" xml:space="preserve">
+    <value>Réservation modifiée.</value>
+  </data>
+  <data name="msg_select_delete" xml:space="preserve">
+    <value>Sélectionnez une réservation à supprimer.</value>
+  </data>
+  <data name="msg_deleted" xml:space="preserve">
+    <value>Réservation supprimée.</value>
+  </data>
+  <data name="msg_cleared" xml:space="preserve">
+    <value>Formulaire vidé.</value>
+  </data>
+  <data name="msg_csv_done" xml:space="preserve">
+    <value>Exportation CSV terminée.</value>
+  </data>
+  <data name="msg_loaded" xml:space="preserve">
+    <value>Réservations chargées.</value>
+  </data>
+  <data name="msg_saved" xml:space="preserve">
+    <value>Réservations enregistrées.</value>
+  </data>
+  <data name="dlg_delete_text" xml:space="preserve">
+    <value>Supprimer la réservation sélectionnée ?</value>
+  </data>
+  <data name="dlg_delete_title" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="dlg_json_text" xml:space="preserve">
+    <value>Choisissez Oui pour charger un fichier JSON, Non pour enregistrer les réservations, ou Annuler.</value>
+  </data>
+  <data name="dlg_json_title" xml:space="preserve">
+    <value>Enregistrer ou charger les réservations</value>
+  </data>
+  <data name="dlg_replace_text" xml:space="preserve">
+    <value>Le chargement remplacera les réservations actuelles de l'application. Continuer ?</value>
+  </data>
+  <data name="dlg_replace_title" xml:space="preserve">
+    <value>Remplacer les réservations</value>
+  </data>
+  <data name="dlg_unsaved_text" xml:space="preserve">
+    <value>Le formulaire contient des modifications qui n'ont pas été ajoutées ni enregistrées. Fermer quand même ?</value>
+  </data>
+  <data name="dlg_unsaved_title" xml:space="preserve">
+    <value>Modifications non enregistrées</value>
+  </data>
+  <data name="dlg_restart_text" xml:space="preserve">
+    <value>Changer de langue redémarre l'application et les modifications non enregistrées du formulaire seront perdues. Continuer ?</value>
+  </data>
+  <data name="err_load_file" xml:space="preserve">
+    <value>Impossible de charger le fichier : {0}</value>
+  </data>
+  <data name="err_save_file" xml:space="preserve">
+    <value>Impossible d'enregistrer le fichier : {0}</value>
+  </data>
+  <data name="err_load_db" xml:space="preserve">
+    <value>Impossible de charger la base de données : {0}</value>
+  </data>
+</root>
