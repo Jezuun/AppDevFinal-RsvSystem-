@@ -14,6 +14,7 @@ namespace RsvApplication
 {
     public partial class ReservationApp : Form
     {
+        // Talks to the SQLite database; all saving and loading goes through this
         private readonly ReservationRepository _repo = new ReservationRepository();
 
         // holds the reservation info while the app is running
@@ -32,7 +33,7 @@ namespace RsvApplication
         {
             InitializeComponent();
             ConfigureForm();
-            LoadFromDatabase();
+            LoadFromDatabase(); // fill the list with reservations saved from earlier sessions
         }
 
         private void ConfigureForm()
@@ -110,6 +111,8 @@ namespace RsvApplication
             // combine selected date and time value into a single dateTime value for rsv start time
             DateTime start = _date.Value.Date.Add(_time.Value.TimeOfDay);
 
+            // Don't allow new bookings in the past (not checked on Update, so staff
+            // can still mark an earlier booking as Seated or Completed)
             if (start < DateTime.Now)
             {
                 msgLbl.Text = "Choose a date and time in the future.";
@@ -165,8 +168,8 @@ namespace RsvApplication
                 Notes = _notes.Text.Trim()
             };
 
-            _reservations.Add(created);
-            _repo.Insert(created);
+            _reservations.Add(created);  // show it in the app
+            _repo.Insert(created);       // save it to the database
 
             msgLbl.Text = "Reservation added.";
             RefreshGrid();
@@ -277,7 +280,7 @@ namespace RsvApplication
             existing.Status = status;
             existing.Notes = _notes.Text.Trim();
 
-            _repo.Update(existing);
+            _repo.Update(existing); // save the edited reservation to the database
 
             // Refresh because Reservation does not notify the grid about property edits.
             RefreshGrid();
@@ -311,8 +314,8 @@ namespace RsvApplication
             }
 
             // Remove it from the BindingList; the grid updates automatically.
-            _reservations.Remove(selected);
-            _repo.Delete(selected.Id);
+            _reservations.Remove(selected);  // remove it from the app's list
+            _repo.Delete(selected.Id);       // remove it from the database too 
             _selectedId = null;
 
             // Clear the fields after deleting the selected row.
@@ -512,6 +515,7 @@ namespace RsvApplication
                                         ? 1
                                         : _reservations.Max(r => r.Id) + 1;
 
+                                    // Make the database match the loaded file so the data survives a restart
                                     _repo.ReplaceAll(_reservations.ToList());
 
                                     RefreshGrid();
@@ -555,6 +559,7 @@ namespace RsvApplication
                 }
             }
         }
+        // Loads saved reservations from the database when the app opens
         private void LoadFromDatabase()
         {
             try
@@ -562,11 +567,13 @@ namespace RsvApplication
                 foreach (Reservation r in _repo.LoadAll())
                     _reservations.Add(r);
 
+                // Continue numbering after the highest saved ID so new IDs never repeat
                 _nextId = _reservations.Count == 0 ? 1 : _reservations.Max(r => r.Id) + 1;
-                RefreshGrid();
+                RefreshGrid(); // update the list and the daily summary
             }
             catch (Exception ex)
             {
+                // Show the problem instead of crashing if the database can't be read
                 MessageBox.Show("Could not load the database: " + ex.Message);
             }
         }
