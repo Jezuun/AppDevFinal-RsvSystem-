@@ -14,6 +14,8 @@ namespace RsvApplication
 {
     public partial class ReservationApp : Form
     {
+        private readonly ReservationRepository _repo = new ReservationRepository();
+
         // holds the reservation info while the app is running
         // bindingList notifies the grid when something changes(added,removed,changed)
         private readonly BindingList<Reservation> _reservations =
@@ -30,6 +32,7 @@ namespace RsvApplication
         {
             InitializeComponent();
             ConfigureForm();
+            LoadFromDatabase();
         }
 
         private void ConfigureForm()
@@ -72,7 +75,7 @@ namespace RsvApplication
         "Table number"
             });
 
-            _date.MinDate = DateTime.Today;
+           
             _date.Value = DateTime.Today;
             //set default time to 6pm
             _time.Value = DateTime.Today.AddHours(18);
@@ -106,6 +109,12 @@ namespace RsvApplication
             }
             // combine selected date and time value into a single dateTime value for rsv start time
             DateTime start = _date.Value.Date.Add(_time.Value.TimeOfDay);
+
+            if (start < DateTime.Now)
+            {
+                msgLbl.Text = "Choose a date and time in the future.";
+                return;
+            }
 
             if (start.TimeOfDay < TimeSpan.FromHours(11) ||
                 start.TimeOfDay > TimeSpan.FromHours(20.5))
@@ -144,7 +153,7 @@ namespace RsvApplication
 
             // creates the rsv and adds it to the list bound to the grid
             //the grid will automatically update to show the new rsv bc grid is bound to list
-            _reservations.Add(new Reservation
+            Reservation created = new Reservation
             {
                 Id = _nextId++,
                 GuestName = name,
@@ -154,7 +163,10 @@ namespace RsvApplication
                 TableNumber = tableNumber,
                 Status = _status.SelectedItem.ToString(),
                 Notes = _notes.Text.Trim()
-            });
+            };
+
+            _reservations.Add(created);
+            _repo.Insert(created);
 
             msgLbl.Text = "Reservation added.";
             RefreshGrid();
@@ -265,6 +277,8 @@ namespace RsvApplication
             existing.Status = status;
             existing.Notes = _notes.Text.Trim();
 
+            _repo.Update(existing);
+
             // Refresh because Reservation does not notify the grid about property edits.
             RefreshGrid();
             msgLbl.Text = "Reservation updated.";
@@ -298,6 +312,7 @@ namespace RsvApplication
 
             // Remove it from the BindingList; the grid updates automatically.
             _reservations.Remove(selected);
+            _repo.Delete(selected.Id);
             _selectedId = null;
 
             // Clear the fields after deleting the selected row.
@@ -497,6 +512,8 @@ namespace RsvApplication
                                         ? 1
                                         : _reservations.Max(r => r.Id) + 1;
 
+                                    _repo.ReplaceAll(_reservations.ToList());
+
                                     RefreshGrid();
                                     msgLbl.Text = "Reservations loaded.";
                                 }
@@ -538,5 +555,21 @@ namespace RsvApplication
                 }
             }
         }
+        private void LoadFromDatabase()
+        {
+            try
+            {
+                foreach (Reservation r in _repo.LoadAll())
+                    _reservations.Add(r);
+
+                _nextId = _reservations.Count == 0 ? 1 : _reservations.Max(r => r.Id) + 1;
+                RefreshGrid();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Could not load the database: " + ex.Message);
+            }
+        }
+
     }
 }
