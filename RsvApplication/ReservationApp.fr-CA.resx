@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Application de réservations</value>
+  </data>
+  <data name="rsvLbl.Text" xml:space="preserve">
+    <value>Réservations</value>
+  </data>
+  <data name="underTitle.Text" xml:space="preserve">
+    <value>Gérez les réservations de votre restaurant au même endroit</value>
+  </data>
+  <data name="langLbl.Text" xml:space="preserve">
+    <value>Langue :</value>
+  </data>
+  <data name="guestlbl.Text" xml:space="preserve">
+    <value>Nom du client :</value>
+  </data>
+  <data name="phoneLbl.Text" xml:space="preserve">
+    <value>Téléphone :</value>
+  </data>
+  <data name="rsvDateLbl.Text" xml:space="preserve">
+    <value>Date de réservation :</value>
+  </data>
+  <data name="Timelbl.Text" xml:space="preserve">
+    <value>Heure :</value>
+  </data>
+  <data name="partySizeLbl.Text" xml:space="preserve">
+    <value>Nombre de personnes :</value>
+  </data>
+  <data name="tblLbl.Text" xml:space="preserve">
+    <value>Table :</value>
+  </data>
+  <data name="statusLbl.Text" xml:space="preserve">
+    <value>Statut :</value>
+  </data>
+  <data name="notesLbl.Text" xml:space="preserve">
+    <value>Notes (facultatif) :</value>
+  </data>
+  <data name="_add.Text" xml:space="preserve">
+    <value>Ajouter la réservation</value>
+  </data>
+  <data name="_update.Text" xml:space="preserve">
+    <value>Modifier la sélection</value>
+  </data>
+  <data name="_delete.Text" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="_clear.Text" xml:space="preserve">
+    <value>Vider le formulaire</value>
+  </data>
+  <data name="msgLbl.Text" xml:space="preserve">
+    <value>* Obligatoire · Les réservations durent 90 minutes · Heures d'ouverture : 11 h – 22 h</value>
+  </data>
+  <data name="findLbl.Text" xml:space="preserve">
+    <value>Chercher :</value>
+  </data>
+  <data name="_filterDate.Text" xml:space="preserve">
+    <value>Date choisie seulement</value>
+  </data>
+  <data name="sortLbl.Text" xml:space="preserve">
+    <value>Trier :</value>
+  </data>
+  <data name="jsonButton.Text" xml:space="preserve">
+    <value>Enregistrer/Charger JSON</value>
+  </data>
+  <data name="csvButton.Text" xml:space="preserve">
+    <value>Exporter en CSV</value>
+  </data>
+  <data name="idColumn.HeaderText" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="GuestColumn.HeaderText" xml:space="preserve">
+    <value>Client</value>
+  </data>
+  <data name="PhoneColumn.HeaderText" xml:space="preserve">
+    <value>Téléphone</value>
+  </data>
+  <data name="DateColumn.HeaderText" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="TimeColumn.HeaderText" xml:space="preserve">
+    <value>Heure</value>
+  </data>
+  <data name="GuestsColumn.HeaderText" xml:space="preserve">
+    <value>Personnes</value>
+  </data>
+  <data name="TableColumn.HeaderText" xml:space="preserve">
+    <value>Table</value>
+  </data>
+  <data name="StatusColumn.HeaderText" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="NotesColumn.HeaderText" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+</root>

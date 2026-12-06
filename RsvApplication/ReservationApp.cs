@@ -34,27 +34,26 @@ namespace RsvApplication
             InitializeComponent();
             ConfigureForm();
             LoadFromDatabase(); // fill the list with reservations saved from earlier sessions
+
+            // Show the language the app is running in. We do this BEFORE connecting the
+            // event; otherwise setting the index would trigger a restart on startup.
+            _language.SelectedIndex = ChangeLanguage.CurrentIndex();
+
+            // Connected in code so we don't touch the Designer file
+            _language.SelectedIndexChanged += _language_SelectedIndexChanged;
         }
 
         private void ConfigureForm()
         {
             _table.Items.Clear();
             // Table Items to dropDownList
-            _table.Items.AddRange(new object[]
+            // Table text comes from Strings.resx so it follows the language
+            // (the code only uses the position in the list, so this is safe)
+            int[] seats = { 2, 2, 2, 4, 4, 4, 4, 6, 6, 6, 8, 8 }; // seats for tables 1-12
+            for (int i = 0; i < seats.Length; i++)
             {
-        "Table 1 - 2 seats",
-        "Table 2 - 2 seats",
-        "Table 3 - 2 seats",
-        "Table 4 - 4 seats",
-        "Table 5 - 4 seats",
-        "Table 6 - 4 seats",
-        "Table 7 - 4 seats",
-        "Table 8 - 6 seats",
-        "Table 9 - 6 seats",
-        "Table 10 - 6 seats",
-        "Table 11 - 8 seats",
-        "Table 12 - 8 seats"
-            });
+                _table.Items.Add(string.Format(Strings.table_item, i + 1, seats[i]));
+            }
 
             _status.Items.Clear();
             // Status Items to dropDownList
@@ -69,14 +68,12 @@ namespace RsvApplication
 
             _sort.Items.Clear();
             // Sorting Items to dropDownList
-            _sort.Items.AddRange(new object[]
-            {
-        "Date and time",
-        "Guest name",
-        "Table number"
-            });
+            // Sort text comes from Strings.resx so it follows the language
+            _sort.Items.Add(Strings.sort_0); // date and time
+            _sort.Items.Add(Strings.sort_1); // guest name
+            _sort.Items.Add(Strings.sort_2); // table number
 
-           
+
             _date.Value = DateTime.Today;
             //set default time to 6pm
             _time.Value = DateTime.Today.AddHours(18);
@@ -91,6 +88,22 @@ namespace RsvApplication
             _grid.DataSource = _reservations;
         }
 
+        // Runs when staff pick a language. The course approach: save it in the config
+        // file, then restart so the whole app (Designer text + Strings) loads in it.
+        private void _language_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (_language.SelectedIndex < 0)
+            { return; }
+
+            // Same language as the one already running: nothing to do
+            if (_language.SelectedIndex == ChangeLanguage.CurrentIndex())
+            { return; }
+
+            string newCode = ChangeLanguage.Codes[_language.SelectedIndex];
+            new ChangeLanguage().UpdateConfig("language", newCode); // save the choice
+            Application.Restart();                                   // reopen in that language
+        }
+
         private void _add_Click(object sender, EventArgs e)
         {
             //removes the extra spaces before validating the input
@@ -99,13 +112,13 @@ namespace RsvApplication
 
             if (name == "" || phone == "")
             {
-                msgLbl.Text = "Enter the guest name and phone number.";
+                msgLbl.Text = Strings.msg_name_phone;
                 return;
             }
 
             if (_table.SelectedIndex < 0 || _status.SelectedItem == null)
             {
-                msgLbl.Text = "Choose a table and status.";
+                msgLbl.Text = Strings.msg_table_status;
                 return;
             }
             // combine selected date and time value into a single dateTime value for rsv start time
@@ -115,14 +128,14 @@ namespace RsvApplication
             // can still mark an earlier booking as Seated or Completed)
             if (start < DateTime.Now)
             {
-                msgLbl.Text = "Choose a date and time in the future.";
+                msgLbl.Text = Strings.msg_future;
                 return;
             }
 
             if (start.TimeOfDay < TimeSpan.FromHours(11) ||
                 start.TimeOfDay > TimeSpan.FromHours(20.5))
             {
-                msgLbl.Text = "Choose a start time between 11:00 AM and 8:30 PM.";
+                msgLbl.Text = Strings.msg_hours;
                 return;
             }
             // cmbBox starts at 0 but table should start at 1 so add 1
@@ -134,7 +147,7 @@ namespace RsvApplication
             if (_party.Value > capacity)
             // Checking seat limit compared to party size to make sure party can seat
             {
-                msgLbl.Text = "That table does not have enough seats.";
+                msgLbl.Text = Strings.msg_seats;
                 return;
             }
 
@@ -150,7 +163,7 @@ namespace RsvApplication
 
             if (conflict)
             {
-                msgLbl.Text = "That table is already booked during this time.";
+                msgLbl.Text = Strings.msg_conflict;
                 return;
             }
 
@@ -171,7 +184,7 @@ namespace RsvApplication
             _reservations.Add(created);  // show it in the app
             _repo.Insert(created);       // save it to the database
 
-            msgLbl.Text = "Reservation added.";
+            msgLbl.Text = Strings.msg_added;
             RefreshGrid();
         }
 
@@ -206,7 +219,7 @@ namespace RsvApplication
             // Updating requires a reservation to be selected in the grid.
             if (!_selectedId.HasValue)
             {
-                msgLbl.Text = "Select a reservation in the list first.";
+                msgLbl.Text = Strings.msg_select_first;
                 return;
             }
 
@@ -215,13 +228,13 @@ namespace RsvApplication
 
             if (name == "" || phone == "")
             {
-                msgLbl.Text = "Enter the guest name and phone number.";
+                msgLbl.Text = Strings.msg_name_phone;
                 return;
             }
 
             if (_table.SelectedIndex < 0 || _status.SelectedItem == null)
             {
-                msgLbl.Text = "Choose a table and status.";
+                msgLbl.Text = Strings.msg_table_status;
                 return;
             }
 
@@ -230,7 +243,7 @@ namespace RsvApplication
             if (start.TimeOfDay < TimeSpan.FromHours(11) ||
                 start.TimeOfDay > TimeSpan.FromHours(20.5))
             {
-                msgLbl.Text = "Choose a start time between 11:00 AM and 8:30 PM.";
+                msgLbl.Text = Strings.msg_hours;
                 return;
             }
 
@@ -241,7 +254,7 @@ namespace RsvApplication
 
             if (_party.Value > capacity)
             {
-                msgLbl.Text = "That table does not have enough seats.";
+                msgLbl.Text = Strings.msg_seats;
                 return;
             }
 
@@ -250,7 +263,7 @@ namespace RsvApplication
 
             if (existing == null)
             {
-                msgLbl.Text = "Could not find that reservation.";
+                msgLbl.Text = Strings.msg_not_found;
                 return;
             }
 
@@ -267,7 +280,7 @@ namespace RsvApplication
 
             if (conflict)
             {
-                msgLbl.Text = "That table is already booked during this time.";
+                msgLbl.Text = Strings.msg_conflict;
                 return;
             }
 
@@ -284,20 +297,20 @@ namespace RsvApplication
 
             // Refresh because Reservation does not notify the grid about property edits.
             RefreshGrid();
-            msgLbl.Text = "Reservation updated.";
+            msgLbl.Text = Strings.msg_updated;
         }
 
         private void _delete_Click(object sender, EventArgs e)
         {
             if (!_selectedId.HasValue)
             {
-                msgLbl.Text = "Select a reservation to delete.";
+                msgLbl.Text = Strings.msg_select_delete;
                 return;
             }
 
             DialogResult answer = MessageBox.Show(
-                "Delete the selected reservation?",
-                "Confirm deletion",
+                Strings.dlg_delete_text,
+                Strings.dlg_delete_title,
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Warning);
 
@@ -309,7 +322,7 @@ namespace RsvApplication
 
             if (selected == null)
             {
-                msgLbl.Text = "Could not find that reservation.";
+                msgLbl.Text = Strings.msg_not_found;
                 return;
             }
 
@@ -331,7 +344,7 @@ namespace RsvApplication
 
             _grid.ClearSelection();
             RefreshGrid();
-            msgLbl.Text = "Reservation deleted.";
+            msgLbl.Text = Strings.msg_deleted;
         }
 
         private void _clear_Click(object sender, EventArgs e)
@@ -353,7 +366,7 @@ namespace RsvApplication
                 _status.SelectedIndex = 0;
 
             _grid.ClearSelection();
-            msgLbl.Text = "Form cleared.";
+            msgLbl.Text = Strings.msg_cleared;
             RefreshGrid();
         }
         private void RefreshGrid()
@@ -380,9 +393,9 @@ namespace RsvApplication
             {
                 string sortChoice = _sort.SelectedItem.ToString();
 
-                if (sortChoice == "Guest name")
+                if (sortChoice == Strings.sort_1) // guest name
                     results = results.OrderBy(r => r.GuestName);
-                else if (sortChoice == "Table number")
+                else if (sortChoice == Strings.sort_2) // table number
                     results = results.OrderBy(r => r.TableNumber)
                                      .ThenBy(r => r.Start);
                 else
@@ -406,14 +419,16 @@ namespace RsvApplication
                             r.Status != "No-show")
                 .ToList();
 
-            _summary.Text = summaryDate.ToString("dddd, MMMM d") +
-                "   " + dayReservations.Count + " reservations   " +
-                dayReservations.Sum(r => r.PartySize) + " guests";
+            // Day and month names follow the language (the culture was set in Program.Main)
+            _summary.Text = string.Format(Strings.summary,
+                summaryDate.ToString("dddd, MMMM d"),
+                dayReservations.Count,
+                dayReservations.Sum(r => r.PartySize));
         }
 
         private void _search_TextChanged(object sender, EventArgs e)
         {
-            RefreshGrid(); 
+            RefreshGrid();
         }
 
         private void _filterDate_CheckedChanged(object sender, EventArgs e)
@@ -464,15 +479,15 @@ namespace RsvApplication
                 }
 
                 File.WriteAllText(dialog.FileName, csv.ToString(), Encoding.UTF8);
-                msgLbl.Text = "CSV export complete.";
+                msgLbl.Text = Strings.msg_csv_done;
             }
         }
 
         private void jsonButton_Click(object sender, EventArgs e)
         {
             DialogResult choice = MessageBox.Show(
-    "Choose Yes to load a JSON file, No to save reservations, or Cancel.",
-    "Save or load reservations",
+    Strings.dlg_json_text,
+    Strings.dlg_json_title,
     MessageBoxButtons.YesNoCancel,
     MessageBoxIcon.Question);
 
@@ -485,8 +500,8 @@ namespace RsvApplication
                     if (dialog.ShowDialog(this) == DialogResult.OK)
                     {
                         DialogResult replace = MessageBox.Show(
-                            "Loading will replace the reservations currently in the app. Continue?",
-                            "Replace reservations",
+                            Strings.dlg_replace_text,
+                            Strings.dlg_replace_title,
                             MessageBoxButtons.YesNo,
                             MessageBoxIcon.Warning);
 
@@ -519,12 +534,12 @@ namespace RsvApplication
                                     _repo.ReplaceAll(_reservations.ToList());
 
                                     RefreshGrid();
-                                    msgLbl.Text = "Reservations loaded.";
+                                    msgLbl.Text = Strings.msg_loaded;
                                 }
                             }
                             catch (Exception ex)
                             {
-                                MessageBox.Show("Could not load the file: " + ex.Message);
+                                MessageBox.Show(string.Format(Strings.err_load_file, ex.Message));
                             }
                         }
                     }
@@ -549,11 +564,11 @@ namespace RsvApplication
                                 serializer.WriteObject(stream, _reservations.ToList());
                             }
 
-                            msgLbl.Text = "Reservations saved.";
+                            msgLbl.Text = Strings.msg_saved;
                         }
                         catch (Exception ex)
                         {
-                            MessageBox.Show("Could not save the file: " + ex.Message);
+                            MessageBox.Show(string.Format(Strings.err_save_file, ex.Message));
                         }
                     }
                 }
@@ -574,7 +589,7 @@ namespace RsvApplication
             catch (Exception ex)
             {
                 // Show the problem instead of crashing if the database can't be read
-                MessageBox.Show("Could not load the database: " + ex.Message);
+                MessageBox.Show(string.Format(Strings.err_load_db, ex.Message));
             }
         }
 

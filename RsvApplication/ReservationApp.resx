@@ -117,6 +117,984 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="_name.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_name.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 146</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="_name.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_name.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="_name.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;_name.Name" xml:space="preserve">
+    <value>_name</value>
+  </data>
+  <data name="&gt;&gt;_name.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_name.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_name.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="_phone.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_phone.Location" type="System.Drawing.Point, System.Drawing">
+    <value>429, 146</value>
+  </data>
+  <data name="_phone.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_phone.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <data name="_phone.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;_phone.Name" xml:space="preserve">
+    <value>_phone</value>
+  </data>
+  <data name="&gt;&gt;_phone.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_phone.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_phone.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="_notes.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_notes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1224, 233</value>
+  </data>
+  <data name="_notes.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_notes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <data name="_notes.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;_notes.Name" xml:space="preserve">
+    <value>_notes</value>
+  </data>
+  <data name="&gt;&gt;_notes.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_notes.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_notes.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="rsvLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 21.75pt, style=Bold</value>
+  </data>
+  <data name="rsvLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 17</value>
+  </data>
+  <data name="rsvLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="rsvLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>533, 44</value>
+  </data>
+  <data name="rsvLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="rsvLbl.Text" xml:space="preserve">
+    <value>Reservations</value>
+  </data>
+  <data name="&gt;&gt;rsvLbl.Name" xml:space="preserve">
+    <value>rsvLbl</value>
+  </data>
+  <data name="&gt;&gt;rsvLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rsvLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;rsvLbl.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="underTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="underTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>35, 70</value>
+  </data>
+  <data name="underTitle.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="underTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>600, 25</value>
+  </data>
+  <data name="underTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="underTitle.Text" xml:space="preserve">
+    <value>Manage your restaurant's Bookings in one place</value>
+  </data>
+  <data name="&gt;&gt;underTitle.Name" xml:space="preserve">
+    <value>underTitle</value>
+  </data>
+  <data name="&gt;&gt;underTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;underTitle.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;underTitle.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="guestlbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="guestlbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="guestlbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 118</value>
+  </data>
+  <data name="guestlbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="guestlbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>97, 20</value>
+  </data>
+  <data name="guestlbl.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="guestlbl.Text" xml:space="preserve">
+    <value>Guest Name :</value>
+  </data>
+  <data name="&gt;&gt;guestlbl.Name" xml:space="preserve">
+    <value>guestlbl</value>
+  </data>
+  <data name="&gt;&gt;guestlbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;guestlbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;guestlbl.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="phoneLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="phoneLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="phoneLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>429, 118</value>
+  </data>
+  <data name="phoneLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="phoneLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>119, 20</value>
+  </data>
+  <data name="phoneLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="phoneLbl.Text" xml:space="preserve">
+    <value>Phone Number  :</value>
+  </data>
+  <data name="&gt;&gt;phoneLbl.Name" xml:space="preserve">
+    <value>phoneLbl</value>
+  </data>
+  <data name="&gt;&gt;phoneLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;phoneLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;phoneLbl.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="rsvDateLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="rsvDateLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="rsvDateLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>827, 118</value>
+  </data>
+  <data name="rsvDateLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="rsvDateLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>133, 20</value>
+  </data>
+  <data name="rsvDateLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="rsvDateLbl.Text" xml:space="preserve">
+    <value>Reservation Date  :</value>
+  </data>
+  <data name="&gt;&gt;rsvDateLbl.Name" xml:space="preserve">
+    <value>rsvDateLbl</value>
+  </data>
+  <data name="&gt;&gt;rsvDateLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rsvDateLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;rsvDateLbl.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="Timelbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="Timelbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="Timelbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1224, 118</value>
+  </data>
+  <data name="Timelbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="Timelbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 20</value>
+  </data>
+  <data name="Timelbl.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="Timelbl.Text" xml:space="preserve">
+    <value>Time  :</value>
+  </data>
+  <data name="&gt;&gt;Timelbl.Name" xml:space="preserve">
+    <value>Timelbl</value>
+  </data>
+  <data name="&gt;&gt;Timelbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Timelbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Timelbl.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="partySizeLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="partySizeLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="partySizeLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 204</value>
+  </data>
+  <data name="partySizeLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="partySizeLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 20</value>
+  </data>
+  <data name="partySizeLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="partySizeLbl.Text" xml:space="preserve">
+    <value>Party Size  :</value>
+  </data>
+  <data name="&gt;&gt;partySizeLbl.Name" xml:space="preserve">
+    <value>partySizeLbl</value>
+  </data>
+  <data name="&gt;&gt;partySizeLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;partySizeLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;partySizeLbl.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="tblLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="tblLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="tblLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>429, 204</value>
+  </data>
+  <data name="tblLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="tblLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>55, 20</value>
+  </data>
+  <data name="tblLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="tblLbl.Text" xml:space="preserve">
+    <value>Table  :</value>
+  </data>
+  <data name="&gt;&gt;tblLbl.Name" xml:space="preserve">
+    <value>tblLbl</value>
+  </data>
+  <data name="&gt;&gt;tblLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tblLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;tblLbl.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="statusLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="statusLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="statusLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>827, 204</value>
+  </data>
+  <data name="statusLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="statusLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 20</value>
+  </data>
+  <data name="statusLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="statusLbl.Text" xml:space="preserve">
+    <value>Status  :</value>
+  </data>
+  <data name="&gt;&gt;statusLbl.Name" xml:space="preserve">
+    <value>statusLbl</value>
+  </data>
+  <data name="&gt;&gt;statusLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;statusLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;statusLbl.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="notesLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="notesLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="notesLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1224, 204</value>
+  </data>
+  <data name="notesLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="notesLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>127, 20</value>
+  </data>
+  <data name="notesLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="notesLbl.Text" xml:space="preserve">
+    <value>Notes(Optional)  :</value>
+  </data>
+  <data name="&gt;&gt;notesLbl.Name" xml:space="preserve">
+    <value>notesLbl</value>
+  </data>
+  <data name="&gt;&gt;notesLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;notesLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;notesLbl.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="_date.CustomFormat" xml:space="preserve">
+    <value>ddd, MMM d, yyyy</value>
+  </data>
+  <data name="_date.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_date.Location" type="System.Drawing.Point, System.Drawing">
+    <value>827, 146</value>
+  </data>
+  <data name="_date.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_date.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <data name="_date.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;_date.Name" xml:space="preserve">
+    <value>_date</value>
+  </data>
+  <data name="&gt;&gt;_date.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_date.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_date.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="_time.CustomFormat" xml:space="preserve">
+    <value>h:mm tt</value>
+  </data>
+  <data name="_time.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_time.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1224, 146</value>
+  </data>
+  <data name="_time.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_time.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <data name="_time.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;_time.Name" xml:space="preserve">
+    <value>_time</value>
+  </data>
+  <data name="&gt;&gt;_time.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_time.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_time.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="_party.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_party.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 233</value>
+  </data>
+  <data name="_party.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_party.Size" type="System.Drawing.Size, System.Drawing">
+    <value>360, 29</value>
+  </data>
+  <data name="_party.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="_party.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="&gt;&gt;_party.Name" xml:space="preserve">
+    <value>_party</value>
+  </data>
+  <data name="&gt;&gt;_party.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_party.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_party.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="_table.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_table.Location" type="System.Drawing.Point, System.Drawing">
+    <value>429, 233</value>
+  </data>
+  <data name="_table.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_table.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <data name="_table.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;_table.Name" xml:space="preserve">
+    <value>_table</value>
+  </data>
+  <data name="&gt;&gt;_table.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_table.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_table.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="_status.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
+  </data>
+  <data name="_status.Location" type="System.Drawing.Point, System.Drawing">
+    <value>827, 233</value>
+  </data>
+  <data name="_status.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_status.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 29</value>
+  </data>
+  <data name="_status.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;_status.Name" xml:space="preserve">
+    <value>_status</value>
+  </data>
+  <data name="&gt;&gt;_status.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_status.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_status.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="_add.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_add.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 294</value>
+  </data>
+  <data name="_add.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_add.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 44</value>
+  </data>
+  <data name="_add.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="_add.Text" xml:space="preserve">
+    <value>Add Reservation</value>
+  </data>
+  <data name="&gt;&gt;_add.Name" xml:space="preserve">
+    <value>_add</value>
+  </data>
+  <data name="&gt;&gt;_add.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_add.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_add.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="msgLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="msgLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="msgLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 347</value>
+  </data>
+  <data name="msgLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="msgLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>521, 20</value>
+  </data>
+  <data name="msgLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="msgLbl.Text" xml:space="preserve">
+    <value>* Required · Reservations last 90 minutes · Opening hours: 11:00 AM–10:00 PM</value>
+  </data>
+  <data name="&gt;&gt;msgLbl.Name" xml:space="preserve">
+    <value>msgLbl</value>
+  </data>
+  <data name="&gt;&gt;msgLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;msgLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;msgLbl.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="_update.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_update.Location" type="System.Drawing.Point, System.Drawing">
+    <value>245, 294</value>
+  </data>
+  <data name="_update.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_update.Size" type="System.Drawing.Size, System.Drawing">
+    <value>213, 44</value>
+  </data>
+  <data name="_update.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="_update.Text" xml:space="preserve">
+    <value>Update Selected</value>
+  </data>
+  <data name="&gt;&gt;_update.Name" xml:space="preserve">
+    <value>_update</value>
+  </data>
+  <data name="&gt;&gt;_update.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_update.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_update.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="_clear.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_clear.Location" type="System.Drawing.Point, System.Drawing">
+    <value>619, 294</value>
+  </data>
+  <data name="_clear.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_clear.Size" type="System.Drawing.Size, System.Drawing">
+    <value>160, 44</value>
+  </data>
+  <data name="_clear.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="_clear.Text" xml:space="preserve">
+    <value>Clear Form</value>
+  </data>
+  <data name="&gt;&gt;_clear.Name" xml:space="preserve">
+    <value>_clear</value>
+  </data>
+  <data name="&gt;&gt;_clear.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_clear.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_clear.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="_delete.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_delete.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 294</value>
+  </data>
+  <data name="_delete.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_delete.Size" type="System.Drawing.Size, System.Drawing">
+    <value>133, 44</value>
+  </data>
+  <data name="_delete.TabIndex" type="System.Int32, mscorlib">
+    <value>23</value>
+  </data>
+  <data name="_delete.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="&gt;&gt;_delete.Name" xml:space="preserve">
+    <value>_delete</value>
+  </data>
+  <data name="&gt;&gt;_delete.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_delete.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_delete.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="findLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="findLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="findLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 414</value>
+  </data>
+  <data name="findLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="findLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 20</value>
+  </data>
+  <data name="findLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="findLbl.Text" xml:space="preserve">
+    <value>Find :</value>
+  </data>
+  <data name="&gt;&gt;findLbl.Name" xml:space="preserve">
+    <value>findLbl</value>
+  </data>
+  <data name="&gt;&gt;findLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;findLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;findLbl.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="_search.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_search.Location" type="System.Drawing.Point, System.Drawing">
+    <value>112, 410</value>
+  </data>
+  <data name="_search.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_search.Size" type="System.Drawing.Size, System.Drawing">
+    <value>279, 27</value>
+  </data>
+  <data name="_search.TabIndex" type="System.Int32, mscorlib">
+    <value>25</value>
+  </data>
+  <data name="&gt;&gt;_search.Name" xml:space="preserve">
+    <value>_search</value>
+  </data>
+  <data name="&gt;&gt;_search.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_search.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_search.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="_filterDate.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="_filterDate.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_filterDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>400, 414</value>
+  </data>
+  <data name="_filterDate.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_filterDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>145, 24</value>
+  </data>
+  <data name="_filterDate.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="_filterDate.Text" xml:space="preserve">
+    <value>Chosen date only</value>
+  </data>
+  <data name="&gt;&gt;_filterDate.Name" xml:space="preserve">
+    <value>_filterDate</value>
+  </data>
+  <data name="&gt;&gt;_filterDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_filterDate.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_filterDate.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="filterDatePicker.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="filterDatePicker.Location" type="System.Drawing.Point, System.Drawing">
+    <value>607, 406</value>
+  </data>
+  <data name="filterDatePicker.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="filterDatePicker.Size" type="System.Drawing.Size, System.Drawing">
+    <value>172, 27</value>
+  </data>
+  <data name="filterDatePicker.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;filterDatePicker.Name" xml:space="preserve">
+    <value>filterDatePicker</value>
+  </data>
+  <data name="&gt;&gt;filterDatePicker.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;filterDatePicker.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;filterDatePicker.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="sortLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="sortLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="sortLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>787, 414</value>
+  </data>
+  <data name="sortLbl.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="sortLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 20</value>
+  </data>
+  <data name="sortLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="sortLbl.Text" xml:space="preserve">
+    <value>Sort :</value>
+  </data>
+  <data name="&gt;&gt;sortLbl.Name" xml:space="preserve">
+    <value>sortLbl</value>
+  </data>
+  <data name="&gt;&gt;sortLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;sortLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;sortLbl.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="_sort.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_sort.Location" type="System.Drawing.Point, System.Drawing">
+    <value>858, 409</value>
+  </data>
+  <data name="_sort.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_sort.Size" type="System.Drawing.Size, System.Drawing">
+    <value>205, 28</value>
+  </data>
+  <data name="_sort.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="&gt;&gt;_sort.Name" xml:space="preserve">
+    <value>_sort</value>
+  </data>
+  <data name="&gt;&gt;_sort.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_sort.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_sort.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="jsonButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="jsonButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1080, 406</value>
+  </data>
+  <data name="jsonButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="jsonButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>213, 44</value>
+  </data>
+  <data name="jsonButton.TabIndex" type="System.Int32, mscorlib">
+    <value>30</value>
+  </data>
+  <data name="jsonButton.Text" xml:space="preserve">
+    <value>Save/Load JSON</value>
+  </data>
+  <data name="&gt;&gt;jsonButton.Name" xml:space="preserve">
+    <value>jsonButton</value>
+  </data>
+  <data name="&gt;&gt;jsonButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;jsonButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;jsonButton.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="csvButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="csvButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1307, 406</value>
+  </data>
+  <data name="csvButton.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="csvButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>193, 44</value>
+  </data>
+  <data name="csvButton.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="csvButton.Text" xml:space="preserve">
+    <value>Export CSV</value>
+  </data>
+  <data name="&gt;&gt;csvButton.Name" xml:space="preserve">
+    <value>csvButton</value>
+  </data>
+  <data name="&gt;&gt;csvButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;csvButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;csvButton.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="_summary.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="_summary.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
+  </data>
+  <data name="_summary.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 465</value>
+  </data>
+  <data name="_summary.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
+  </data>
+  <data name="_summary.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 23</value>
+  </data>
+  <data name="_summary.TabIndex" type="System.Int32, mscorlib">
+    <value>32</value>
+  </data>
+  <data name="_summary.Text" xml:space="preserve">
+    <value>Today: 0 reservations · 0 guests</value>
+  </data>
+  <data name="&gt;&gt;_summary.Name" xml:space="preserve">
+    <value>_summary</value>
+  </data>
+  <data name="&gt;&gt;_summary.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_summary.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_summary.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
   <metadata name="idColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
@@ -144,31 +1122,250 @@
   <metadata name="NotesColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="_grid.Location" type="System.Drawing.Point, System.Drawing">
+    <value>32, 507</value>
+  </data>
+  <data name="_grid.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="_grid.RowHeadersWidth" type="System.Int32, mscorlib">
+    <value>51</value>
+  </data>
+  <data name="_grid.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1589, 470</value>
+  </data>
+  <data name="_grid.TabIndex" type="System.Int32, mscorlib">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;_grid.Name" xml:space="preserve">
+    <value>_grid</value>
+  </data>
+  <data name="&gt;&gt;_grid.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_grid.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_grid.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
   <metadata name="idColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="idColumn.HeaderText" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="idColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="GuestColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="GuestColumn.HeaderText" xml:space="preserve">
+    <value>Guest</value>
+  </data>
+  <data name="GuestColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="PhoneColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="PhoneColumn.HeaderText" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="PhoneColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="DateColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="DateColumn.HeaderText" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="DateColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="TimeColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="TimeColumn.HeaderText" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="TimeColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="GuestsColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="GuestsColumn.HeaderText" xml:space="preserve">
+    <value>Guests</value>
+  </data>
+  <data name="GuestsColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="TableColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="TableColumn.HeaderText" xml:space="preserve">
+    <value>Table</value>
+  </data>
+  <data name="TableColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="StatusColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="StatusColumn.HeaderText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
   <metadata name="NotesColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <data name="NotesColumn.HeaderText" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="NotesColumn.MinimumWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="langLbl.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="langLbl.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="langLbl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1224, 30</value>
+  </data>
+  <data name="langLbl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 20</value>
+  </data>
+  <data name="langLbl.TabIndex" type="System.Int32, mscorlib">
+    <value>34</value>
+  </data>
+  <data name="langLbl.Text" xml:space="preserve">
+    <value>Language :</value>
+  </data>
+  <data name="&gt;&gt;langLbl.Name" xml:space="preserve">
+    <value>langLbl</value>
+  </data>
+  <data name="&gt;&gt;langLbl.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;langLbl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;langLbl.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="_language.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="_language.Items" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="_language.Items1" xml:space="preserve">
+    <value>French</value>
+  </data>
+  <data name="_language.Items2" xml:space="preserve">
+    <value>Spanish</value>
+  </data>
+  <data name="_language.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1330, 26</value>
+  </data>
+  <data name="_language.Size" type="System.Drawing.Size, System.Drawing">
+    <value>253, 28</value>
+  </data>
+  <data name="_language.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;_language.Name" xml:space="preserve">
+    <value>_language</value>
+  </data>
+  <data name="&gt;&gt;_language.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;_language.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;_language.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>8, 16</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1632, 961</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Reservation Application</value>
+  </data>
+  <data name="&gt;&gt;idColumn.Name" xml:space="preserve">
+    <value>idColumn</value>
+  </data>
+  <data name="&gt;&gt;idColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;GuestColumn.Name" xml:space="preserve">
+    <value>GuestColumn</value>
+  </data>
+  <data name="&gt;&gt;GuestColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PhoneColumn.Name" xml:space="preserve">
+    <value>PhoneColumn</value>
+  </data>
+  <data name="&gt;&gt;PhoneColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DateColumn.Name" xml:space="preserve">
+    <value>DateColumn</value>
+  </data>
+  <data name="&gt;&gt;DateColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TimeColumn.Name" xml:space="preserve">
+    <value>TimeColumn</value>
+  </data>
+  <data name="&gt;&gt;TimeColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;GuestsColumn.Name" xml:space="preserve">
+    <value>GuestsColumn</value>
+  </data>
+  <data name="&gt;&gt;GuestsColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TableColumn.Name" xml:space="preserve">
+    <value>TableColumn</value>
+  </data>
+  <data name="&gt;&gt;TableColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;StatusColumn.Name" xml:space="preserve">
+    <value>StatusColumn</value>
+  </data>
+  <data name="&gt;&gt;StatusColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;NotesColumn.Name" xml:space="preserve">
+    <value>NotesColumn</value>
+  </data>
+  <data name="&gt;&gt;NotesColumn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ReservationApp</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
 </root>
