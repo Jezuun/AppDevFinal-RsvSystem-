@@ -29,6 +29,11 @@ namespace RsvApplication
 
         // Prevents the grid selection event from running while its rows are refreshed.
         private bool _refreshingGrid = false;
+        // True when reservations changed since the last JSON save
+        private bool _unsavedChanges = false;
+
+        // True while the language switch restarts the app, so the warning is skipped then
+        private bool _restarting = false;
         public ReservationApp()
         {
             InitializeComponent();
@@ -41,6 +46,8 @@ namespace RsvApplication
 
             // Connected in code so we don't touch the Designer file
             _language.SelectedIndexChanged += _language_SelectedIndexChanged;
+
+            FormClosing += ReservationApp_FormClosing; // ask about unsaved changes on close
         }
 
         private void ConfigureForm()
@@ -101,7 +108,8 @@ namespace RsvApplication
 
             string newCode = ChangeLanguage.Codes[_language.SelectedIndex];
             new ChangeLanguage().UpdateConfig("language", newCode); // save the choice
-            Application.Restart();                                   // reopen in that language
+            _restarting = true;          // don't show the unsaved warning for this restart
+            Application.Restart();       // reopen in that language
         }
 
         private void _add_Click(object sender, EventArgs e)
@@ -183,6 +191,7 @@ namespace RsvApplication
 
             _reservations.Add(created);  // show it in the app
             _repo.Insert(created);       // save it to the database
+            _unsavedChanges = true;      // JSON file is now out of date
 
             msgLbl.Text = Strings.msg_added;
             RefreshGrid();
@@ -294,6 +303,7 @@ namespace RsvApplication
             existing.Notes = _notes.Text.Trim();
 
             _repo.Update(existing); // save the edited reservation to the database
+            _unsavedChanges = true;
 
             // Refresh because Reservation does not notify the grid about property edits.
             RefreshGrid();
@@ -329,6 +339,7 @@ namespace RsvApplication
             // Remove it from the BindingList; the grid updates automatically.
             _reservations.Remove(selected);  // remove it from the app's list
             _repo.Delete(selected.Id);       // remove it from the database too 
+            _unsavedChanges = true;
             _selectedId = null;
 
             // Clear the fields after deleting the selected row.
@@ -532,6 +543,7 @@ namespace RsvApplication
 
                                     // Make the database match the loaded file so the data survives a restart
                                     _repo.ReplaceAll(_reservations.ToList());
+                                    _unsavedChanges = false; // the app now matches the file that was just loaded
 
                                     RefreshGrid();
                                     msgLbl.Text = Strings.msg_loaded;
@@ -547,31 +559,7 @@ namespace RsvApplication
             }
             else if (choice == DialogResult.No)
             {
-                using (SaveFileDialog dialog = new SaveFileDialog())
-                {
-                    dialog.Filter = "JSON files (*.json)|*.json";
-                    dialog.FileName = "reservations.json";
-
-                    if (dialog.ShowDialog(this) == DialogResult.OK)
-                    {
-                        try
-                        {
-                            DataContractJsonSerializer serializer =
-                                new DataContractJsonSerializer(typeof(List<Reservation>));
-
-                            using (FileStream stream = File.Create(dialog.FileName))
-                            {
-                                serializer.WriteObject(stream, _reservations.ToList());
-                            }
-
-                            msgLbl.Text = Strings.msg_saved;
-                        }
-                        catch (Exception ex)
-                        {
-                            MessageBox.Show(string.Format(Strings.err_save_file, ex.Message));
-                        }
-                    }
-                }
+                SaveToJsonFile(); // shared save routine; also clears the unsaved-changes flag
             }
         }
         // Loads saved reservations from the database when the app opens
@@ -591,6 +579,66 @@ namespace RsvApplication
                 // Show the problem instead of crashing if the database can't be read
                 MessageBox.Show(string.Format(Strings.err_load_db, ex.Message));
             }
+        }
+        // Saves all reservations to a JSON file chosen by the user.
+        // Returns true only if the file was actually written.
+        private bool SaveToJsonFile()
+        {
+            using (SaveFileDialog dialog = new SaveFileDialog())
+            {
+                dialog.Filter = "JSON files (*.json)|*.json";
+                dialog.FileName = "reservations.json";
+
+                // User closed the dialog without choosing a file
+                if (dialog.ShowDialog(this) != DialogResult.OK)
+                    return false;
+
+                try
+                {
+                    DataContractJsonSerializer serializer =
+                        new DataContractJsonSerializer(typeof(List<Reservation>));
+
+                    using (FileStream stream = File.Create(dialog.FileName))
+                    {
+                        serializer.WriteObject(stream, _reservations.ToList());
+                    }
+
+                    msgLbl.Text = Strings.msg_saved;
+                    _unsavedChanges = false; // everything is now saved
+                    return true;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(string.Format(Strings.err_save_file, ex.Message));
+                    return false;
+                }
+            }
+        }
+
+        // Runs every time the window is about to close
+        private void ReservationApp_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            // Nothing to warn about, or the app is only restarting for a language change
+            if (!_unsavedChanges || _restarting)
+                return;
+
+            DialogResult answer = MessageBox.Show(
+                Strings.dlg_unsaved_text,
+                Strings.dlg_unsaved_title,
+                MessageBoxButtons.YesNoCancel,
+                MessageBoxIcon.Question);
+
+            if (answer == DialogResult.Cancel)
+            {
+                e.Cancel = true; // stay open
+            }
+            else if (answer == DialogResult.Yes)
+            {
+                // Try to save; if the user cancels the save dialog or it fails, stay open
+                if (!SaveToJsonFile())
+                    e.Cancel = true;
+            }
+            // No = close without saving (the data is still in the database)
         }
 
     }
