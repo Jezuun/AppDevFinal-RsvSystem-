@@ -20,6 +20,9 @@ This app gives staff one place to enter, find, and manage reservations.
 - View the reservation and guest totals for a date
 - Export reservations to CSV
 - Save and load reservations as JSON
+- Automatic storage in a local SQLite database
+- Warning on close if there are unsaved changes
+- Interface available in English, French (Canada), and Spanish
 
 ## Booking rules
 
@@ -34,16 +37,25 @@ This app gives staff one place to enter, find, and manage reservations.
 - C#
 - Windows Forms
 - .NET Framework 4.8
+- SQLite (System.Data.SQLite via NuGet)
 
 ## Open and run
 
 1. Open `RsvApplication.slnx` in Visual Studio.
 2. Set `RsvApplication` as the startup project if Visual Studio prompts you.
-3. Build the solution, then run the app.
+3. Build the solution (NuGet restores the SQLite package automatically), then run the app.
 
-## Current storage status
+## Storage
 
-Reservations are held in memory while the app is open. JSON save/load provides manual file storage. Automatic database storage and the unsaved-changes warning are still planned.
+Reservations are saved automatically to a SQLite database at `%AppData%\RsvApplication\reservations.db`. The file is created on first run and kept outside the project folder. JSON save/load is also available for manual backups, and a sample `reservations.json` is included for testing. Reservations can also be exported to CSV.
+
+## Languages
+
+The app supports English, French (Canada), and Spanish. The selected language is saved in the app's config file and applied after a restart.
+
+## Project documents
+
+`Extra Documents.zip` contains the user manual, the presentation, the revised proposal, and sample CSV and JSON files.
 
 ## Team
 
